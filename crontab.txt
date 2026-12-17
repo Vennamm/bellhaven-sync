@@ -1,0 +1,3 @@
+# Daily Bellhaven sync at 6:00 AM (Linux/macOS cron equivalent of run_daily.bat).
+# CRM_KEY must be set in the cron environment. Proposals only; the CRM changes on Approve.
+0 6 * * * cd /path/to/bellhaven-sync && . .venv/bin/activate && python pull.py && python scrape.py && python match.py >> data/daily.log 2>&1
